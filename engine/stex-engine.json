@@ -1,0 +1,61 @@
+{
+ "version": "7d8f2d03a0a95688",
+ "texLive": 2026,
+ "bundles": [
+  "core",
+  "fmt-pdflatex",
+  "l3",
+  "amsmath",
+  "fonts-cm",
+  "fonts-cmextra",
+  "fonts-symbols",
+  "graphics",
+  "tex-generic",
+  "tex-latex-misc",
+  "utils",
+  "hyperref",
+  "fonts-misc",
+  "tex-context",
+  "extra-maps",
+  "stex-extra"
+ ],
+ "lmBundles": [
+  "fonts-lm-tfm",
+  "fonts-lm-type1"
+ ],
+ "deferred": [
+  "stex-symbols",
+  "stex-more"
+ ],
+ "firstBytes": 32612558,
+ "files": {
+  "busytex.wasm.pack": 13222187,
+  "busytex.js": 299658,
+  "worker.js": 129481,
+  "file-manifest.json.pack": 107720,
+  "package-map.json.pack": 39,
+  "bundle-deps.json.pack": 82,
+  "bundles.json.pack": 4492,
+  "core.pack": 784276,
+  "fmt-pdflatex.pack": 2258515,
+  "l3.pack": 304494,
+  "amsmath.pack": 122952,
+  "fonts-cm.pack": 4068426,
+  "fonts-cmextra.pack": 31300,
+  "fonts-symbols.pack": 23706,
+  "graphics.pack": 29807,
+  "tex-generic.pack": 1131125,
+  "tex-latex-misc.pack": 1427074,
+  "utils.pack": 15336,
+  "hyperref.pack": 186707,
+  "fonts-misc.pack": 721580,
+  "tex-context.pack": 41317,
+  "extra-maps.pack": 59854,
+  "fonts-lm-tfm.pack": 622707,
+  "fonts-lm-type1.pack": 9007354,
+  "stex-extra.pack": 7641359,
+  "stex-symbols.pack": 5021327,
+  "stex-more.pack": 1058342,
+  "LICENSE-siglum.txt": 1071
+ }
+}
